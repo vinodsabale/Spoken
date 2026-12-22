@@ -34,3 +34,25 @@ You need Node.js installed to run/build the React project. For hosting, run `npm
 - Each option shows English first and Marathi meaning below it.
 - The correct answer and explanation are hidden until the learner selects an option. After selection, the correct answer, English explanation, Marathi explanation and important word meanings appear.
 
+
+## Unique content update (QA checked)
+The daily learning bank now contains:
+- 100 distinct MCQ questions, each with four distinct options, English explanation, Marathi explanation, question translation and Marathi meanings for every option.
+- 50 distinct English sentences with Marathi translations.
+- 150 distinct vocabulary words with Marathi meanings and example sentences.
+- 50 distinct Marathi-to-English word questions with three distinct English options and Marathi meanings for the options.
+- One reading paragraph made up of 21 sentences, with a Marathi translation.
+- One 12-line shopkeeper conversation, with Marathi meaning shown under every English line.
+
+The daily selection rotates the order based on the local calendar date. The built-in content bank is finite; it does not generate unlimited new lessons with AI.
+
+
+## Final QA correction
+- Find Correct Word now shows a Marathi meaning for each of the three English choices (including distractors); for example: वेळ → Time (वेळ), Team (संघ), Tile (फरशी / टाइल).
+- The MCQ daily builder now uses the 100-item bank directly and does not generate questions by cycling a 10-question subset.
+- A startup content QA check verifies exact item counts, uniqueness and translation presence.
+- A fresh browser-storage namespace prevents old saved demo data and old question positions from being reused.
+
+
+### Daily reset and progress
+The daily learning key uses Asia/Kolkata and changes at 12:00 AM IST. Daily question pools are shuffled deterministically from the full date. Progress is stored in this browser only; it is not synchronized between devices.
